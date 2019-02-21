@@ -1,2 +1,2 @@
-# Taylor's Portfolio Adventure
-🌱it's growing
+# taylor's exhilarating portfolio adventure
+🌱it grows
